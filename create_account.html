@@ -1,0 +1,49 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Resturant</title>
+    
+    <link rel="stylesheet" href="style/all.min.css">
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+    <link rel="stylesheet" href="style/create_account.css">
+</head>
+    <body>
+        <div class="main">
+            <form action="login.html" onsubmit="return check()">
+                <div class="space"></div>
+                <h2>Create Account</h2>
+                <div class="cont">
+                    <div class="first">
+                    <input type="text" placeholder="  First Name" class="style firstName">
+                    <input type="text" placeholder="  Last Name" class="style lastName">
+                    </div>
+                    <div class="second">
+                    <input type="text" placeholder="  Email@gmail.com" class="style email">
+                    <input type="number" placeholder="  Your Number" class="style phone">
+                    </div>
+                    <div class="third">
+                    <input type="password" placeholder="  Password" class="style password">
+                    <input type="password" placeholder="  Confirm Password" class="style confirmPassword">
+                    </div>
+                    <div class="fourth">
+                        <select id="gender" name="gender">
+                            <option value="" disabled selected>-- Gender --</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                       </select>
+                        <input type="date" class="style birthday">
+                    </div>
+                </div>
+                    <div class="space"></div>
+                <div class="center">
+                     <button class="create">Create Account</button>
+                </div>
+                <span class="message text-center text-danger fs-2"></span>
+            </form>
+        
+    
+        </div>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/create_account.js"></script>
+    </body>
+</html>

@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 100%;
+    background-image: linear-gradient(90deg, #14293b, black, #14293b, black, #14293b, black, #14293b, black);
+    animation: back-color 10s linear infinite;
+    transition: 0.3s;
+    background-size: 800% 800%;
+    border-right: .3em solid #3bff3b;
+    border-left: .3em solid #3bff3b;
+    border-radius: 0.5em;
+}
+
+@keyframes back-color {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+
+}
+
+.main .back {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    background: rgba(255, 255, 255, 0.13);
+    backdrop-filter: blur(10px);
+    padding: 0.3em;
+    animation: animation ease 1.8s;
+
+}
+
+.main .back a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+    transition: 0.3s;
+}
+
+.main .back a:hover {
+    color: #3bff3b;
+    transform: scale(1.2);
+}
+
+.main .back i {
+    margin-top: 0.4em;
+    color: white;
+}
+
+.navbar-brand,
+.nav-link,
+.navbar-nav {
+    color: white;
+}
+
+.space {
+    width: 100%;
+    height: 5vh;
+}
+
+
+.main .card h2 {
+    color:#3bff3b;
+    font-weight: 500;
+}
+
+
+
+.main .card {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    padding: 0.7em;
+    border-radius: 0.5em;
+    transition: 0.3s;
+    animation: animation ease 1.3s;
+
+}
+
+@keyframes animation {
+    0% {
+        opacity: .3;
+        margin-left: 4em;
+        transform: scale(0.8);
+    }
+
+    100% {
+        opacity: 1;
+
+    }
+}
+
+.main .card button {
+    border: none;
+    border-radius: 0.5em;
+    font-weight: bold;
+    padding: 0.3em 0.1em !important;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.main .card button:hover
+{
+    background-color: #3bff3b;
+}
+.left
+{
+    width: 80% !important;
+    gap: 0.5em;
+}
+.right
+{
+    width: 20% !important;
+
+}
